@@ -48,7 +48,7 @@ export function ARScene() {
 
   useXR8({
     canvasRef: xrCanvasRef,
-    targetName: 'test',
+    targetName: 'test-target',
     onTargetStateChange: setTargetState,
     getCameraRef: getCamera,
     getAdvanceRef: getAdvance,
