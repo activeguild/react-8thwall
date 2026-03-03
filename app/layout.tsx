@@ -18,7 +18,7 @@ export default function RootLayout({
         <meta name="apple-mobile-web-app-capable" content="yes" />
         {/* 8thwall engine (Bazel local server) */}
         <Script
-          src="https://localhost:8888/reality/app/xr/js/xr.js"
+          src={`https://${process.env.NEXT_PUBLIC_XR8_HOST ?? 'localhost'}:8888/reality/app/xr/js/xr.js`}
           strategy="beforeInteractive"
         />
       </head>
